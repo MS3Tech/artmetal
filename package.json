@@ -1,0 +1,15 @@
+{
+  "name": "artmetal",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "setup": "npm --prefix admin install && npm --prefix site install && npx --prefix admin playwright install chromium",
+    "dev:admin": "npm --prefix admin run dev",
+    "dev:site": "npm --prefix site run dev",
+    "build": "npm --prefix admin run build && npm --prefix site run build",
+    "preview:admin": "npm --prefix admin run preview",
+    "preview:site": "npm --prefix site run preview",
+    "test": "npm --prefix admin test && npm --prefix site test"
+  },
+  "engines": { "node": ">=22" }
+}

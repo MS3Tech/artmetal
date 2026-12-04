@@ -1,0 +1,4 @@
+{ "version": "0.0.1", "configurations": [
+  { "name": "admin-preview", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "admin", "run", "preview"], "port": 4210 },
+  { "name": "site-preview", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "site", "run", "preview"], "port": 4220 }
+] }

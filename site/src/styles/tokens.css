@@ -1,0 +1,68 @@
+/* Tokens do painel Artmetal. Três paletas tiradas do mundo do produto, trocáveis por ?paleta=.
+   Papel fixo: --accent = IA e ação principal; --human = vendedor (pessoa); --ok = pago ou entregue; --warn = pede atenção. */
+:root {
+  color-scheme: light;
+
+  /* pintura (padrão): vermelho da pintura do engate e das faixas do logo, azul do cantão da bandeira */
+  --nh: 265;
+  --bg: oklch(0.975 0.004 var(--nh));
+  --surface: oklch(1 0 0);
+  --sunken: oklch(0.955 0.006 var(--nh));
+  --line: oklch(0.905 0.008 var(--nh));
+  --line-strong: oklch(0.83 0.012 var(--nh));
+  --ink: oklch(0.2 0.02 var(--nh));
+  --ink-2: oklch(0.44 0.02 var(--nh));
+  --ink-3: oklch(0.7 0.015 var(--nh));
+  --accent: oklch(0.51 0.2 20);
+  --accent-strong: oklch(0.44 0.18 20);
+  --accent-soft: oklch(0.955 0.025 20);
+  --on-accent: oklch(1 0 0);
+  --human: oklch(0.42 0.15 265);
+  --human-soft: oklch(0.95 0.025 265);
+  --ok: oklch(0.5 0.13 150);
+  --ok-soft: oklch(0.96 0.035 150);
+  --warn: oklch(0.52 0.12 70);
+  --warn-soft: oklch(0.96 0.045 85);
+  --side-bg: oklch(0.17 0.012 var(--nh));
+  --side-line: oklch(0.27 0.014 var(--nh));
+  --side-ink: oklch(0.96 0.004 var(--nh));
+  --side-mute: oklch(0.74 0.012 var(--nh));
+  --side-active: oklch(0.25 0.014 var(--nh));
+  --btn: var(--ink);
+  --on-btn: oklch(1 0 0);
+
+  --shadow-float: 0 1px 2px oklch(0.2 0.02 var(--nh) / 0.05), 0 10px 28px -12px oklch(0.2 0.02 var(--nh) / 0.16);
+
+  --font-text: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Archivo Variable', 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px;
+  --r-control: 8px; --r-card: 14px; --r-pill: 999px;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 100ms; --t-base: 150ms;
+}
+
+/* ranger: azul da Ranger do feed, tangerina da seta e da luz de reboque */
+:root[data-paleta='ranger'] {
+  --nh: 262;
+  --accent: oklch(0.46 0.21 264);
+  --accent-strong: oklch(0.39 0.19 264);
+  --accent-soft: oklch(0.955 0.025 264);
+  --human: oklch(0.55 0.16 45);
+  --human-soft: oklch(0.96 0.035 60);
+  --warn: oklch(0.5 0.13 25);
+  --warn-soft: oklch(0.96 0.025 25);
+}
+
+/* sinal: preto fosco da linha preta, amarelo de sinalização de reboque, azul do aço temperado */
+:root[data-paleta='sinal'] {
+  --nh: 90;
+  --bg: oklch(0.975 0.003 var(--nh));
+  --accent: oklch(0.5 0.105 78);
+  --accent-strong: oklch(0.43 0.09 78);
+  --accent-soft: oklch(0.955 0.05 92);
+  --human: oklch(0.45 0.09 245);
+  --human-soft: oklch(0.955 0.02 245);
+  --warn: oklch(0.5 0.15 30);
+  --warn-soft: oklch(0.96 0.025 30);
+}
